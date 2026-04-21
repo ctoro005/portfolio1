@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Toni Rönnberg | Game Dev Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <!-- I believe a disclaimer is fitting for a professional look -->
+    <div class="disclaimer-bar">
+        <p>Portfolio Website | Student Project - All content for demonstration purposes</p>
+    </div>
+
+    
+    <!-- dark overlay makes the text more readable on the background image -->
+    <div class="dark-overlay" id="darkOverlay"></div>
+
+    <!-- fog effect! looks cool, gives a gloomy vibe. but took a while to get it working -->
+    <div class="fog-overlay" id="fogOverlay">
+        <div class="fog-layer"></div>
+        <div class="fog-layer"></div>
+        <div class="fog-layer"></div>
+        <div class="fog-layer"></div>
+    </div>
+
+    <!-- navigation - hamburger menu that works on mobile -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Toni Rönnberg</span>
+                <span class="logo-subtitle">Game Development Student</span>
+            </div>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- hero section for main title and introduction -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="glitch-text">Aspiring Game Developer</h1>
+                <p class="tagline">Toni Rönnberg - 27 year old game programming student. Lots of ideas, just waiting on the skills to see them through.</p>
+                <div class="hero-buttons">
+                    <a href="about.html" class="btn btn-primary">Enter the Crypt</a>
+                    <a href="projects.html" class="btn btn-secondary">View Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- quick preview and little personality -->
+        <section class="quick-preview">
+            <div class="container">
+                <div class="preview-card">
+                    <h2>The Horror Begins...</h2>
+                    <p>Never have I ever lost as much sleep to actual horrors as I have to the endless nightmares of issues in these codes.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">27</span>
+                            <span class="stat-label">Years Old</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">0 to Hero</span>
+                            <span class="stat-label">Coding Journey</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">Infinity</span>
+                            <span class="stat-label">Ideas</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- contact form through a free service suggested by snapchat AI. no backend needed -->
+        <section class="contact-form-section">
+            <div class="container">
+                <div class="form-card">
+                    <h2>Contact Me</h2>
+                    <p>Messages go to <strong>ctoro005@edu.xamk.fi</strong></p>
+                    <form action="https://formsubmit.co/ctoro005@edu.xamk.fi" method="POST">
+                        <input type="hidden" name="_subject" value="New Portfolio Message">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_template" value="table">
+                        <div class="form-group">
+                            <label for="name">Name (required)</label>
+                            <input type="text" id="name" name="name" required placeholder="Your name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email (required)</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" placeholder="What is this about?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message (required)</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="Your message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                    <p class="form-note">Your message goes directly to my school email.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <!-- again, to make the page look more professional. a closing disclaimer -->
+        <div class="container">
+            <p>© 2026 Toni Rönnberg | Game Development Student | Portfolio</p>
+            <p class="footer-disclaimer">Student project - All content for demonstration</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

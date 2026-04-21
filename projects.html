@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Toni Rönnberg | Projects</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <div class="disclaimer-bar">
+        <p>Portfolio Website | Student Project - All content for demonstration purposes</p>
+    </div>
+
+    <div class="dark-overlay" id="darkOverlay"></div>
+
+    <div class="fog-overlay" id="fogOverlay">
+        <div class="fog-layer"></div>
+        <div class="fog-layer"></div>
+        <div class="fog-layer"></div>
+        <div class="fog-layer"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Toni Rönnberg</span>
+                <span class="logo-subtitle">Game Development Student</span>
+            </div>
+            <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="projects.html" class="active">Projects</a></li>
+                <li><a href="skills.html">Skills</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1 class="section-title">My Projects</h1>
+                <p class="subtitle">School projects so far. More coming soon.</p>
+            </div>
+        </section>
+
+        <section class="projects-grid-section">
+            <div class="container">
+                <div class="projects-grid">
+                    <!-- Project 1 - 3D Character (Coming Soon) -->
+                    <!-- still working on this. couldn't get a good picture of the character since it's not fully ready yet. will add soon -->
+                    <div class="project-card">
+                        <div class="project-image coming-soon-image">
+                            <div class="coming-soon-placeholder">
+                                <div class="placeholder-icon"></div>
+                                <h3>Coming Soon</h3>
+                                <p>First 3D Character Model</p>
+                                <small>Not finished yet</small>
+                            </div>
+                        </div>
+
+                    <!-- I'm happy with how this turned out and I very enjoy the lighting and how the office looks -->
+                    <!-- Project 2 - Unity Level Design (Completed) -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <img src="images/level-design.png" alt="Unity level design" onerror="this.src='https://placehold.co/600x400/1a1a2e/ff3366?text=Level+Design'">
+                        </div>
+                        <div class="project-content">
+                            <h2>First Unity Level Design</h2>
+                            <p class="project-tag">School Project | Completed</p>
+                            <p>A dark corridor with atmospheric lighting and jump scares. Learned about Unity's lighting system, prefabs, and basic C# scripting.</p>
+                            <div class="project-tech">
+                                <span>Unity</span>
+                                <span>C#</span>
+                            </div>
+                            <div class="status-badge completed">Completed</div>
+                        </div>
+                    </div>
+
+                    <!-- I wanted to leave some space for future expansion and to give an image of active student -->
+                    <!-- Project 3 - Future Project -->
+                    <div class="project-card future">
+                        <div class="project-content">
+                            <h2>Future Project</h2>
+                            <p class="project-tag">Independent Project</p>
+                            <p>A full horror game prototype. Ideas are brewing. Skills are being gathered.</p>
+                            <div class="future-badge">In Development</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 Toni Rönnberg | Game Development Student | Portfolio</p>
+            <p class="footer-disclaimer">Student project - All content for demonstration</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

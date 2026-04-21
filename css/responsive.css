@@ -1,0 +1,129 @@
+/* tried to make it work on all devices. used 2 phones and desktops of 2 friends */
+
+/* tablets */
+@media screen and (min-width: 768px) {
+    .container {
+        padding: 0 30px;
+    }
+    
+    h1 {
+        font-size: 3.5rem;
+    }
+    
+    h2 {
+        font-size: 2.2rem;
+    }
+    
+    .hero {
+        min-height: 70vh;
+    }
+    
+    .tagline {
+        font-size: 1.5rem;
+    }
+    
+    .stats {
+        gap: 2rem;
+    }
+    
+    .stat-number {
+        font-size: 2.5rem;
+    }
+}
+
+/* laptops and desktops */
+@media screen and (min-width: 1024px) {
+    .container {
+        padding: 0 40px;
+    }
+    
+    h1 {
+        font-size: 4rem;
+    }
+    
+    .hero {
+        min-height: 80vh;
+    }
+    
+    .projects-grid,
+    .skills-grid,
+    .about-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* big wide screens - friend who owns one never did try... */
+@media screen and (min-width: 1440px) {
+    .container {
+        max-width: 1400px;
+    }
+    
+    h1 {
+        font-size: 5rem;
+    }
+    
+    .hero-content {
+        max-width: 1000px;
+    }
+    
+    .projects-grid {
+        gap: 3rem;
+    }
+}
+
+/* smaller phones - just in case */
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    h2 {
+        font-size: 1.3rem;
+    }
+    
+    .section-title {
+        font-size: 1.6rem;
+    }
+    
+    .card,
+    .preview-card,
+    .form-card {
+        padding: 1rem;
+    }
+    
+    .form-group input,
+    .form-group textarea {
+        padding: 8px;
+    }
+    
+    .btn {
+        padding: 8px 16px;
+        font-size: 0.85rem;
+    }
+    
+    .skill-icon {
+        font-size: 2.5rem;
+    }
+    
+    footer {
+        padding: 1.5rem;
+        font-size: 0.8rem;
+    }
+}
+
+/* landscape mode on phones, suggested by a friend */
+@media screen and (max-width: 767px) and (orientation: landscape) {
+    .hero {
+        min-height: 100vh;
+    }
+    
+    .nav-menu {
+        top: 70px;
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+}

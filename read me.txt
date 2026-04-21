@@ -1,0 +1,56 @@
+PORTFOLIO PROJECT REFLECTION
+Toni Rönnberg
+Course Project
+
+WHAT I LEARNED:
+- How to make a responsive website that works on phones and computers.
+- CSS animations (fog effect, glitch text) - these were tricky.
+- JavaScript intervals and events for the generator minigame 
+  (these I had to remove since the minigame as a whole had too many issues, bugs and struggles to perform).
+- localStorage to save data between page refreshes. (was a part of the minigame).
+- How to embed a contact form that sends emails.
+
+WHAT I STRUGGLED WITH:
+- The minigame skill check animation and timing took me HOURS to get right. Only for it to break later.
+- The hamburger menu on mobile was confusing at first as this was my first introduction to JS.
+- Getting the fog effect to look good without hiding the text.
+
+WHAT I WOULD IMPROVE:
+- I want to add the removed minigame back later.
+- I want the fog to be more dynamic, maybe even animated.
+- Overall polishing to the site.
+
+SOURCES I USED:
+- W3Schools for HTML/CSS basics.
+- Stack Overflow for JavaScript help.
+- YouTube tutorials for CSS animations and javascripting.
+- MDN Web Docs for localStorage and Audio API.
+- FormSubmit.co for the contact form (free service suggested by snapchat AI).
+- I did consult two engineering friends of mine. Other being an electrician and the other a programmer.
+
+TIME SPENT:
+- Design and planning: ~6 hours.
+- HTML/CSS structure: ~8 hours.
+- Generator minigame: ~14 hours.
+- Testing and fixing bugs: ~5 hours.
+- Total: ~33 hours.
+
+THINGS I'M PROUD OF:
+- The generator minigame was a cool concept that almost worked!
+- The fog effect looks cool.
+- It works on my phone and laptop.
+
+NOTE TO TEACHER:
+I used online resources and tutorials to help me build this.
+I also did use the AI tool from snapchat on few difficult parts, 
+trying to learn to get the minigame working with java script. But I eventually scrapped it.
+Not only because it didn't work, but I wasn't sure if use of AI was even allowed.
+I had tens of broken versions of the webpage so that eventually it just refused to work.
+Even when the same code seemed to work as a fresh new project.
+I had to rewrite a simplified version of a working version as a whole new project,
+and into a whole new fresh github repository.
+I have no idea where my previous saves went, as I failed to find any of my files,
+or my versions from the saved repository on my laptops github desktop app.
+When I tried to open the file from the repository it said "oops, looks like the file no longer exists",
+even though the last save could had been only minutes before.
+#rant

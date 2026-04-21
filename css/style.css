@@ -1,0 +1,631 @@
+/* Main styles - I'm still learning so sorry if this is a bit messy and unorganized */
+/* Used alot of youtube, reels and w3school */
+
+@import url('https://fonts.googleapis.com/css2?family=Creepster&family=Special+Elite&family=Inter:wght@300;400;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body styles - I tried to make the background look spooky like a horror game menu */
+body {
+    font-family: 'Inter', 'Special Elite', monospace;
+    background: url('../images/bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    background-color: #0a050f;
+    color: #e0e0e0;
+    line-height: 1.6;
+    min-height: 100vh;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+/* Disclaimer Bar */
+.disclaimer-bar {
+    background: rgba(139, 0, 0, 0.85);
+    color: #ffcc00;
+    text-align: center;
+    padding: 6px;
+    font-size: 0.7rem;
+    font-family: 'Special Elite', monospace;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1001;
+    backdrop-filter: blur(5px);
+    border-bottom: 1px solid #ff3366;
+}
+
+/* Dark Overlay - MADE LIGHTER (was 0.6 was too dark, now 0.4) */
+.dark-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 0;
+    pointer-events: none;
+}
+
+/* Fog Effect - MADE LIGHTER (was 0.3 bit too cloudy and dirty, now 0.15) */
+.fog-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 1;
+    overflow: hidden;
+    opacity: 0.15;
+}
+
+.fog-layer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 100%;
+    background: radial-gradient(circle at center, rgba(100, 80, 70, 0.08) 0%, rgba(50, 40, 35, 0.04) 50%, transparent 80%);
+    animation: fogDrift 20s linear infinite;
+}
+
+.fog-layer:nth-child(2) {
+    background: radial-gradient(circle at 30% 50%, rgba(120, 90, 75, 0.06) 0%, rgba(60, 45, 40, 0.03) 60%, transparent 90%);
+    animation: fogDrift 25s linear infinite reverse;
+}
+
+.fog-layer:nth-child(3) {
+    background: radial-gradient(circle at 70% 80%, rgba(80, 65, 55, 0.05) 0%, rgba(40, 30, 25, 0.02) 70%, transparent 100%);
+    animation: fogDrift 30s linear infinite;
+    animation-delay: -5s;
+}
+
+.fog-layer:nth-child(4) {
+    background: radial-gradient(circle at 50% 30%, rgba(90, 75, 65, 0.04) 0%, rgba(55, 45, 40, 0.02) 60%, transparent 100%);
+    animation: fogDrift 22s linear infinite reverse;
+    animation-delay: -10s;
+}
+
+@keyframes fogDrift {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(-25%); }
+    100% { transform: translateX(-50%); }
+}
+
+/* Container */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 2;
+}
+
+/* Navigation - had trouble with the hamburger menu initially */
+.navbar {
+    background: rgba(10, 5, 15, 0.95);
+    border-bottom: 2px solid #8b0000;
+    position: sticky;
+    top: 32px;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-text {
+    font-family: 'Creepster', cursive;
+    font-size: 1.5rem;
+    color: #ff3366;
+    text-shadow: 0 0 10px rgba(255, 51, 102, 0.5);
+    line-height: 1.2;
+}
+
+.logo-subtitle {
+    font-size: 0.7rem;
+    color: #aaa;
+    font-family: 'Special Elite', monospace;
+}
+
+/* Hamburger Menu - shows only on mobile */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 10px;
+}
+
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background: #ff3366;
+    margin: 3px 0;
+    transition: 0.3s;
+    border-radius: 2px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu li a {
+    color: #e0e0e0;
+    text-decoration: none;
+    font-family: 'Special Elite', monospace;
+    font-size: 1.1rem;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s;
+    border-radius: 5px;
+}
+
+.nav-menu li a:hover,
+.nav-menu li a.active {
+    color: #ff3366;
+    background: rgba(255, 51, 102, 0.1);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    font-family: 'Special Elite', monospace;
+    font-size: 1rem;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: all 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn-primary {
+    background: #8b0000;
+    color: white;
+    border: 1px solid #ff3366;
+}
+
+.btn-primary:hover {
+    background: #ff3366;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: transparent;
+    color: #ff3366;
+    border: 1px solid #ff3366;
+}
+
+.btn-secondary:hover {
+    background: rgba(255, 51, 102, 0.1);
+}
+
+/* Cards - the bubbles or boxes that hold content */
+.card, .preview-card, .form-card, .project-card, .skill-card, .goals-card,
+.bio-card, .favorites-card, .fun-facts {
+    background: rgba(20, 15, 25, 0.85);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(139, 0, 0, 0.5);
+    border-radius: 15px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    transition: transform 0.3s;
+}
+
+.card:hover, .project-card:hover, .skill-card:hover {
+    transform: translateY(-5px);
+    border-color: #ff3366;
+}
+
+/* Typography */
+h1, h2, h3, .glitch-text {
+    font-family: 'Creepster', cursive;
+    color: #ff3366;
+    margin-bottom: 1rem;
+}
+
+h1 { font-size: 3rem; }
+h2 { font-size: 2rem; border-left: 4px solid #ff3366; padding-left: 15px; }
+.section-title { text-align: center; border-left: none; font-size: 3rem; }
+.subtitle { text-align: center; color: #aaa; margin-bottom: 2rem; }
+
+/* Hero Section */
+.hero {
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.tagline {
+    font-size: 1.3rem;
+    margin: 1.5rem 0;
+    color: #ccc;
+}
+
+/* Glitch Effect - saw on a youtube reel and wanted to try it - not as frequent or flashy as wanted but it's cool */
+@keyframes glitch {
+    0%,100% { text-shadow: 0 0 0 #ff3366; }
+    96% { text-shadow: -2px 0 #ff3366, 2px 0 #00ff00; }
+    97% { text-shadow: 2px 0 #ff3366, -2px 0 #00ff00; }
+    98% { text-shadow: -2px 0 #ff3366, 2px 0 #00ff00; }
+    99% { text-shadow: 0 0 0 #ff3366; }
+}
+
+/* Stats */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.stat-number {
+    display: block;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ff3366;
+    font-family: 'Creepster', cursive;
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+/* Form */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-family: 'Special Elite', monospace;
+    color: #ff3366;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.6);
+    border: 1px solid #8b0000;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Inter', monospace;
+}
+
+.form-note {
+    font-size: 0.7rem;
+    color: #666;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Projects Grid */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 2rem;
+}
+
+.project-image img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.project-tag {
+    color: #ff3366;
+    font-size: 0.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.project-tech span {
+    background: rgba(139, 0, 0, 0.3);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    color: #ff3366;
+    font-family: 'Special Elite', monospace;
+}
+
+.coming-soon {
+    background: rgba(20, 10, 25, 0.9);
+    text-align: center;
+    display: flex;
+    align-items: center;
+}
+
+.future-badge {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 5px 15px;
+    background: #8b0000;
+    border-radius: 20px;
+    font-size: 0.8rem;
+}
+
+/* Skills Grid */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.skill-card {
+    text-align: center;
+}
+
+.skill-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.skill-level {
+    height: 8px;
+    background: #333;
+    border-radius: 4px;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+
+/* Coming Soon Placeholder Styles */
+.coming-soon-image {
+    background: linear-gradient(135deg, #1a0a2e, #0a0515);
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.coming-soon-placeholder {
+    text-align: center;
+    padding: 2rem;
+}
+
+.coming-soon-placeholder .placeholder-icon {
+    width: 50px;
+    height: 50px;
+    margin: 0 auto 1rem;
+    background: rgba(139, 0, 0, 0.3);
+    border-radius: 50%;
+    position: relative;
+}
+
+.coming-soon-placeholder .placeholder-icon::before {
+    content: "3D";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 1rem;
+    color: #ff3366;
+    font-family: 'Special Elite', monospace;
+}
+
+.coming-soon-placeholder h3 {
+    color: #ff3366;
+    font-size: 1.2rem;
+    margin-bottom: 0.3rem;
+}
+
+.coming-soon-placeholder p {
+    color: #aaa;
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+}
+
+.coming-soon-placeholder small {
+    color: #666;
+    font-size: 0.7rem;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-family: 'Special Elite', monospace;
+    background: rgba(139, 0, 0, 0.3);
+    color: #ff3366;
+    border: 1px solid #ff3366;
+}
+
+.status-badge.completed {
+    background: rgba(0, 255, 0, 0.1);
+    color: #00ff00;
+    border-color: #00ff00;
+}
+
+.level-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #8b0000, #ff3366);
+    border-radius: 4px;
+    transition: width 1s;
+}
+
+.skill-sub {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+.future-skill {
+    background: rgba(20, 10, 25, 0.7);
+    border-style: dashed;
+}
+
+/* About Grid */
+.about-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.top-five {
+    margin-top: 1rem;
+    padding-left: 1.5rem;
+}
+
+.top-five li {
+    margin: 0.5rem 0;
+}
+
+.quote {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-left: 3px solid #ff3366;
+    font-style: italic;
+}
+
+.quote-author {
+    font-size: 0.8rem;
+    color: #ff3366;
+    margin-top: 8px;
+    text-align: right;
+}
+
+/* Goals List */
+.goals-list {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.goals-list li {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid rgba(139, 0, 0, 0.3);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: rgba(10, 5, 15, 0.95);
+    border-top: 1px solid #8b0000;
+    margin-top: 3rem;
+}
+
+footer p {
+    color: #888;
+    font-size: 0.9rem;
+    font-family: 'Special Elite', monospace;
+}
+
+.footer-disclaimer {
+    font-size: 0.7rem;
+    color: #666;
+    margin-top: 8px;
+}
+
+/* Scrollbar for fun */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1a1a2e;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #8b0000;
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #ff3366;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .navbar { top: 28px; }
+    .logo-text { font-size: 1.2rem; }
+    .logo-subtitle { font-size: 0.6rem; }
+    .disclaimer-bar { font-size: 0.6rem; padding: 4px; }
+    
+    .hamburger { display: flex; }
+    
+    .nav-menu {
+        position: fixed;
+        left: -100%;
+        top: 70px;
+        flex-direction: column;
+        background: rgba(10, 5, 15, 0.98);
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+        padding: 2rem 0;
+        gap: 1.5rem;
+        z-index: 999;
+    }
+    
+    .nav-menu.active { left: 0; }
+    
+    .hamburger.active span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -6px);
+    }
+    
+    .card, .preview-card, .form-card, .project-card, .skill-card {
+        padding: 1.2rem;
+    }
+    
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+    .section-title { font-size: 2rem; }
+    .hero { padding: 2rem 1rem; min-height: 50vh; }
+    .tagline { font-size: 1rem; }
+    .stats { flex-direction: column; gap: 1rem; }
+    .projects-grid, .skills-grid, .about-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+    .container { padding: 0 15px; }
+    h1 { font-size: 1.6rem; }
+    .btn { padding: 8px 16px; font-size: 0.85rem; }
+    .skill-icon { font-size: 2.5rem; }
+    footer { padding: 1.5rem; }
+}
